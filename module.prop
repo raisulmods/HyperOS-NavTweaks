@@ -1,0 +1,6 @@
+id=HideNavBar
+name=HyperOS NavTweaks
+version=1.0.2
+versionCode=102
+author=Raisul
+description=HyperOS 3 gesture navigation tuning: hides the navigation handle and sets navigation bar/frame dimensions to zero while retaining a 32dp gesture touch-height resource. Made by Raisul.

@@ -1,0 +1,5 @@
+
+        Disable the going back gestures?
+
+        Vol+ = Yes , Vol- = No
+

@@ -1,0 +1,4 @@
+
+		Desativar o gesto de voltar?
+
+		Vol + = Sim, Vol- = Nao

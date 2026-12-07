@@ -1,0 +1,4 @@
+
+		Escolha a sensitividade do gesto.
+
+		Vol + = Baixo (padrao do modulo), Vol- = alto (padrao do Android)

@@ -1,0 +1,4 @@
+
+        Disable home/recent gestures? (to use gesture apps)
+
+        Vol+ = Yes , Vol- = No

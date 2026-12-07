@@ -1,0 +1,5 @@
+
+        Hide the buttons under the keyboard?
+        (Back button/Switch keyboard button)
+
+        Vol+ = Yes , Vol- = No

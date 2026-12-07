@@ -1,0 +1,5 @@
+
+        How should the going back gesture be disabled?
+
+        Vol+ = Only on the left, Vol- = Completely (for gesture apps)
+
