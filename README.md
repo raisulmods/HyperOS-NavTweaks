@@ -28,9 +28,9 @@ The project aims to hide the gesture navigation indicator and reduce unnecessary
 | Component | Configuration |
 |---|---|
 | Android skin | Xiaomi HyperOS 3 |
-| Target build | HyperOS 3.0.6 China |
-| Root manager | Magisk |
-| Launcher | Google Launcher |
+| Target build | HyperOS 3 |
+| Root manager | Magisk,KernalSU,APatch |
+| Launcher | System Launcher(Poco Launcher Not Tested) |
 | Navigation | Full-screen gestures |
 
 Other devices and HyperOS versions are not yet verified.
