@@ -83,6 +83,16 @@ Use this module at your own risk.
 
 Navigation-related modifications may affect system gestures or user interface behavior. Keep a backup and know how to disable Magisk modules before installation.
 
+
+## Community & Support
+
+Join the official Telegram channel for updates, announcements, new releases, and support.
+
+**[Join @raisulmods on Telegram](https://t.me/raisulmods)**
+
+**[Download the latest release](https://github.com/raisulmods/HyperOS-NavTweaks/releases)**
+
+
 ---
 
 <p align="center">
